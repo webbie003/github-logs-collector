@@ -15,8 +15,8 @@ One or more CRITICAL or HIGH vulnerabilities were detected.
 
 | Property | Value |
 |:---|:---|
-| Scan time | `2026-11-30 12:06:15 UTC` |
-| Commit | `04166e67b2c88e7e53612f84b35fb37df6adcba5` |
+| Scan time | `2026-12-07 11:57:27 UTC` |
+| Commit | `f493ec135eb0e462cdea89246aad1b0feece5643` |
 | Scanner | `Trivy` |
 | Scan type | Container image vulnerability scan |
 | Policy gate | `CRITICAL,HIGH` |
@@ -26,11 +26,11 @@ One or more CRITICAL or HIGH vulnerabilities were detected.
 | Severity | Findings |
 |:---|---:|
 | Critical | 0 |
-| High | 3 |
-| Medium | 7 |
-| Low | 4 |
+| High | 10 |
+| Medium | 11 |
+| Low | 10 |
 | Unknown | 0 |
-| **Total** | **14** |
+| **Total** | **31** |
 
 ## Scanned Targets
 
@@ -59,4 +59,4 @@ High and Critical container vulnerability findings and
 repository secret findings are uploaded separately to the
 GitHub repository Security / Code Scanning interface.
 
-[View this workflow run](https://github.com/webbie003/github-logs-collector/actions/runs/46415245125)
+[View this workflow run](https://github.com/webbie003/github-logs-collector/actions/runs/47815005608)
